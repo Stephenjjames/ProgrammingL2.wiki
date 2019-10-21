@@ -1,6 +1,6 @@
 Welcome to the ProgrammingL2 wiki!
 
-This game will be a side on shooter with the character on the left side shooting waves of enemies coming in waves from the right. As the waves increase some of the skins will change and difficulty will increase to give better difficulty.
+This game will be a top down shooter with the character on the left side shooting waves of enemies coming in from the right. As the waves increase the difficulty will increase to give better difficulty.
 
 You will win by completing a number of waves depending on the difficulty as it will be harder with the different difficulties.
 
